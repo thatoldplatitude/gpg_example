@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Encrypt Message</title>
+
+    <style>
+      form {
+        display: flex;
+        flex-direction: column;
+        width: fit-content;
+        gap: 8px;
+      }
+
+      textarea {
+        margin-bottom: 8px;
+      }
+    </style>
+</head>
+<body>
+    <div id="navbar"></div>
+    <form id="encryptMessageForm">
+      <label for="fileName">File Name: </label>
+      <input
+      type="text"
+      id="fileName"
+      name="fileName"
+      placeholder="filename42069">
+
+      <label for="messageTextArea">Write message Here: </label>
+      <textarea
+      id="messageTextArea"
+      name="message"
+      placeholder="Write some key shit in here nerd."
+      rows="30"
+      cols="50"></textarea>
+
+      <select id="selectRecipients" name="recipients" multiple>
+        <option disabled>Select Recipient(s)</option>
+      </select>
+
+      <button type="submit">
+          Submit
+      </button>
+    </form>
+
+    <pre id="result"></pre>
+
+    <script src="/javascript/encryptMessage.js"></script>
+    <script src="/javascript/navbar.js"></script>
+
+</body>
+</html>
